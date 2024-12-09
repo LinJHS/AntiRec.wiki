@@ -1,0 +1,38 @@
+# Usage
+
+Welcome to the AntiRec Usage guide. Here you will find detailed instructions on how to use the different features provided by the AntiRec application. Each section below corresponds to one of the main functionalities available on the home page.
+
+## Home Page Overview
+
+Upon launching AntiRec, you are greeted with a simple and intuitive interface that provides quick access to the most commonly used functions:
+
+- **启动 Anti Rec**: Start using AntiRec for its primary function.
+- **查看历史通信记录**: Review past communication records managed by AntiRec.
+- **同步对抗扰动库**: Keep your anti-disturbance library up-to-date.
+- **配置接口**: Customize the settings of AntiRec to fit your needs.
+
+## Using AntiRec
+
+### 启动 Anti Rec
+
+Clicking the "启动 Anti Rec" button initializes the core functionality of AntiRec. Ensure that all configurations are set correctly before starting.
+
+### 查看历史通信记录
+
+To review past communications or logs that have been processed by AntiRec, click on "查看历史通信记录". This feature allows you to inspect previous interactions, which can be useful for auditing purposes or troubleshooting issues.
+
+### 同步对抗扰动库
+
+The "同步对抗扰动库" option is designed to ensure that your local copy of the anti-disturbance library is synchronized with the latest updates from the server. Keeping this library updated is crucial for maintaining the effectiveness of AntiRec's protective measures against disturbances. Click this button to initiate the synchronization process.
+
+### 配置接口
+
+For advanced users who need to customize the behavior of AntiRec, the "配置接口" feature provides access to a variety of settings. These settings include ASR function switch and API Keys Settings.
+
+## Additional Notes
+
+- Always make sure to back up any important data before making significant changes to configurations or performing operations like synchronization.
+- Regularly check for updates to ensure you are running the most recent version of AntiRec, as updates often contain important bug fixes and new features.
+- If you encounter any issues while using AntiRec, consider checking the [Issues](https://github.com/LinJHS/AntiRec/issues) page on GitHub for similar problems or opening a new issue if necessary.
+
+We hope this guide helps you effectively utilize AntiRec. If you have further questions or require assistance, please visit our [Issues](https://github.com/LinJHS/AntiRec/issues) page.

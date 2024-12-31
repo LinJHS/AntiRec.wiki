@@ -6,28 +6,28 @@ Welcome to the AntiRec Usage guide. Here you will find detailed instructions on 
 
 Upon launching AntiRec, you are greeted with a simple and intuitive interface that provides quick access to the most commonly used functions:
 
-- **启动 Anti Rec**: Start using AntiRec for its primary function.
-- **查看历史通信记录**: Review past communication records managed by AntiRec.
-- **同步对抗扰动库**: Keep your anti-disturbance library up-to-date.
-- **配置接口**: Customize the settings of AntiRec to fit your needs.
+- **Start Anti Rec**: Start using AntiRec for its primary function.
+- **View Historical Communication Records**: Review past communication records managed by AntiRec.
+- **Synchronize Anti-disturbance Library**: Keep your anti-disturbance library up-to-date.
+- **Configure API**: Customize the settings of AntiRec to fit your needs.
 
 ## Using AntiRec
 
-### 启动 Anti Rec
+### Start Anti Rec
 
 Clicking the "启动 Anti Rec" button initializes the core functionality of AntiRec. Ensure that all configurations are set correctly before starting.
 
-### 查看历史通信记录
+### View Historical Communication Records
 
 To review past communications or logs that have been processed by AntiRec, click on "查看历史通信记录". This feature allows you to inspect previous interactions, which can be useful for auditing purposes or troubleshooting issues.
 
-### 同步对抗扰动库
+### Synchronize Anti-disturbance Library
 
-The "同步对抗扰动库" option is designed to ensure that your local copy of the anti-disturbance library is synchronized with the latest updates from the server. Keeping this library updated is crucial for maintaining the effectiveness of AntiRec's protective measures against disturbances. Click this button to initiate the synchronization process.
+The "Synchronize Anti-disturbance Library" option is designed to ensure that your local copy of the anti-disturbance library is synchronized with the latest updates from the server. Keeping this library updated is crucial for maintaining the effectiveness of AntiRec's protective measures against disturbances. Click this button to initiate the synchronization process.
 
-### 配置接口
+### Configure API
 
-For advanced users who need to customize the behavior of AntiRec, the "配置接口" feature provides access to a variety of settings. These settings include ASR function switch and API Keys Settings.
+For advanced users who need to customize the behavior of AntiRec, the "Configure API" feature provides access to a variety of settings. These settings include ASR function switch and API Keys Settings.
 
 ## Additional Notes
 

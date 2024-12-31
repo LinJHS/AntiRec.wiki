@@ -15,11 +15,11 @@ Upon launching AntiRec, you are greeted with a simple and intuitive interface th
 
 ### Start Anti Rec
 
-Clicking the "启动 Anti Rec" button initializes the core functionality of AntiRec. Ensure that all configurations are set correctly before starting.
+Clicking the "Start Anti Rec" button initializes the core functionality of AntiRec. Ensure that all configurations are set correctly before starting.
 
 ### View Historical Communication Records
 
-To review past communications or logs that have been processed by AntiRec, click on "查看历史通信记录". This feature allows you to inspect previous interactions, which can be useful for auditing purposes or troubleshooting issues.
+To review past communications or logs that have been processed by AntiRec, click on "View Historical Communication Records". This feature allows you to inspect previous interactions, which can be useful for auditing purposes or troubleshooting issues.
 
 ### Synchronize Anti-disturbance Library
 

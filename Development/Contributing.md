@@ -1,5 +1,3 @@
-# Contributing
-
 We welcome contributions from everyone! Whether you're fixing a bug, implementing a new feature, improving documentation, or submitting feedback, your participation helps make AntiRec better for all users. Below are guidelines to help you get started with contributing.
 
 ## How to Contribute

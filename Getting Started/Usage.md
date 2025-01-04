@@ -1,5 +1,3 @@
-# Usage
-
 Welcome to the AntiRec Usage guide. Here you will find detailed instructions on how to use the different features provided by the AntiRec application. Each section below corresponds to one of the main functionalities available on the home page.
 
 ## Home Page Overview

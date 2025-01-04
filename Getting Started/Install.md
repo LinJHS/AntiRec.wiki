@@ -1,9 +1,7 @@
-
-# Installation
-
 ## Installing from a Release Package
 
 The easiest way to get started with AntiRec is by installing it from a pre-built release package.
+
 
 1. **Download the Latest Release**
 
@@ -11,7 +9,11 @@ The easiest way to get started with AntiRec is by installing it from a pre-built
 2. **Run the Installer**
 
    Once downloaded, locate the installer file and double-click it to start the installation process. Follow the on-screen instructions to complete the installation. The installer will set up everything needed to run AntiRec on your system.
-3. **Launch the Application**
+
+3. **Install a virtual sound card driver**
+
+   Install a virtual sound card driver such as "Virtual Audio Cable" on your system
+4. **Launch the Application**
 
    After installation, you can launch AntiRec.
 
@@ -27,6 +29,7 @@ Before you begin, ensure that your system meets the following prerequisites:
 - Git installed and configured on your machine.
 - Node.js (with npm or pnpm) installed. We recommend using pnpm for dependency management in this project.
 - Rust and Cargo installed as they are required by Tauri.
+- A virtual sound card driver such as "Virtual Audio Cable"
 
 You can download and install these tools from their official websites if necessary.
 
